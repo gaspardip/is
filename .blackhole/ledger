@@ -1,0 +1,20 @@
+blackhole-ledger 1
+core/no-suppression	42	source/index.ts
+core/no-suppression	4	source/types.ts
+core/no-suppression	35	test/test.ts
+ts/no-comments	58	source/index.ts
+ts/no-comments	10	source/types.ts
+ts/no-comments	73	test/test.ts
+ts/no-explicit-any	13	source/index.ts
+ts/no-explicit-any	2	source/types.ts
+ts/no-explicit-any	7	test/test.ts
+ts/no-explicit-return-types	11	source/index.ts
+ts/no-explicit-return-types	5	test/test.ts
+ts/no-known-value-widening	13	source/index.ts
+ts/no-runtime-typeof	9	source/index.ts
+ts/no-unknown-parameters	7	source/index.ts
+ts/no-unknown-parameters	2	source/types.ts
+ts/no-unknown-parameters	3	test/test.ts
+ts/no-unknown-returns	1	source/index.ts
+ts/no-unknown-returns	2	test/test.ts
+ts/no-unsafe-dictionary-type	1	test/test.ts
